@@ -1,0 +1,133 @@
+/* body {
+  font-family: Arial;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+h1 {
+  color: #333;
+}
+
+.search-box {
+  margin: 20px;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px;
+  cursor: pointer;
+}
+
+#profile {
+  margin: 20px;
+}
+
+.repo {
+  background: white;
+  margin: 10px auto;
+  padding: 10px;
+  width: 300px;
+  border-radius: 8px;
+} */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  min-height: 100vh;
+  text-align: center;
+  color: #333;
+}
+
+/* Title */
+h1 {
+  margin-top: 30px;
+  color: white;
+  font-size: 2.5rem;
+}
+
+/* Search Box */
+.search-box {
+  margin: 30px auto;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 320px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+input {
+  padding: 10px;
+  width: 70%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #007bff;
+}
+
+/* Profile Card */
+#profile {
+  margin: 20px auto;
+  width: 320px;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+#profile img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+/* Repo Section */
+#repos {
+  margin-top: 20px;
+}
+
+/* Repo Cards */
+.repo {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: transform 0.2s;
+}
+
+.repo:hover {
+  transform: scale(1.05);
+}
+
+.repo h3 {
+  color: #333;
+}
+
+.repo p {
+  color: #777;
+}
