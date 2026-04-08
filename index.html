@@ -14,6 +14,23 @@
     <button onclick="getUser()">Search</button>
   </div>
 
+  <!-- Filters -->
+  <div class="filters">
+    <button onclick="filterRepos('all')">All</button>
+    <button onclick="filterRepos('popular')">⭐ Popular</button>
+    <button onclick="filterRepos('js')">JavaScript</button>
+  </div>
+
+  <!-- Sort -->
+  <div class="filters">
+    <button onclick="sortRepos('stars')">Sort by Stars</button>
+    <button onclick="sortRepos('forks')">Sort by Forks</button>
+    <button onclick="sortRepos('name')">Sort by Name</button>
+  </div>
+
+  <!-- Search inside repos -->
+  <input type="text" id="searchRepo" placeholder="Search repository..." onkeyup="searchRepo()" />
+
   <div id="profile"></div>
   <div id="repos"></div>
 
